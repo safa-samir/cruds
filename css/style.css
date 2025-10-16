@@ -1,0 +1,12 @@
+section .title{
+    width: fit-content;
+}
+.form-control:focus,
+.form-select:focus{
+    box-shadow: none;
+    border-bottom:2px solid darkcyan !important;
+}
+.img-container {
+    height: 150px;
+    overflow: hidden;
+}

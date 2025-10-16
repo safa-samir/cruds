@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="section1">
+        <div class="title shadow text-center mx-auto p-2 mb-4 mt-3">
+            <h1><span class="text-info">E</span>LONSOL <span class="text-info">S</span>TORE</h1>
+        </div>
+        <div class="container">
+            <div class="form-floating mb-3">
+                <input type="text" class="form-control border-0 border-bottom rounded-0" id="productName" placeholder="name@example.com">
+                <label for="productName">Product Name</label>
+            </div>
+            <div class="form-floating mb-3">
+                <input type="number" class="form-control border-0 border-bottom rounded-0" id="productPrice" placeholder="name@example.com">
+                <label for="productprice">Product Price</label>
+            </div>
+            <div class="form-floating">
+                <select class="form-select border-0 border-bottom rounded-0" id="productCategory" aria-label="Floating label select example">
+                    <option id="defaultOption" selected disabled hidden>choose your product</option>
+                    <option>Mobile phone</option>
+                    <option>Labtop</option>
+                    <option>Printer</option>
+                    <option>TV</option>
+                    <option>Speaker</option>
+                    <option>Headphone</option>
+                </select>
+                <label for="floatingSelect">Product Category</label>
+            </div>
+            <div class="form-floating mb-3">
+                <textarea class="form-control border-0 border-bottom rounded-0" id="productDiscription" placeholder="name@example.com"></textarea>
+                <label for="productdiscription">Message ....</label>
+            </div>
+            <div class="form-floating mb-3">
+                <input type="file" class="form-control border-0 border-bottom rounded-0" id="productImage" placeholder="name@example.com">
+                <label for="productimage">Choose File</label>
+            </div>
+            <button onclick="addProduct()" class="btn bg-info border-0 py-1 rounded-2 text-white">Add Product</button>
+
+        </div>
+    </section>
+
+    
+    <section class="section2 mt-5">
+        <div class="container mt-4">
+            <div class="search text-center">
+                <input oninput="searchByName(this.value)" type="search" placeholder="search ?" class="form-control p-2 my-5 border shadow">
+            </div>
+            <div id="containerElement" class="row row-cols-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5 g-4">
+            </div>
+        </div>
+    </section>
+    
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
